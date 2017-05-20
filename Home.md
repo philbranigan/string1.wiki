@@ -1,0 +1,2 @@
+Welcome to the string1 wiki!
+As part of a privacy and security initiative Phil Branigan started this investigation into exactly how datagrams can be monitored in real time flow to see if the theoretical capture and modify in flight principle is possible. This project is driven by the current concerns regarding net neutrality whereby the whole integrity of the internet will be compromised if stakeholder companies invoke technology that governs network speed. 
